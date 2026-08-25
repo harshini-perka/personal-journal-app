@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Journal App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">PERSONAL JOURNAL APP</p>
+        <h1>Write. Reflect. Remember.</h1>
+        <p class="subtitle">A simple private space for recording your daily thoughts and reflections.</p>
+      </div>
+      <div class="date-card">
+        <span>Today</span>
+        <strong id="todayDate">--</strong>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="card editor-card">
+        <div class="section-heading">
+          <div>
+            <h2>New Journal Entry</h2>
+            <p>Your entry will automatically receive a date and time.</p>
+          </div>
+          <span class="status" id="saveStatus">Ready</span>
+        </div>
+
+        <textarea id="journalText" placeholder="Write your thoughts, feelings, ideas, or reflections here..."></textarea>
+
+        <div class="editor-footer">
+          <span id="charCount">0 characters</span>
+          <div class="actions">
+            <button class="secondary" id="clearBtn" type="button">Clear</button>
+            <button class="primary" id="saveBtn" type="button">Save Entry</button>
+          </div>
+        </div>
+        <p class="message" id="message" role="status"></p>
+      </article>
+
+      <aside class="card entries-card">
+        <div class="section-heading">
+          <div>
+            <h2>Previous Entries</h2>
+            <p>Select an entry to read it again.</p>
+          </div>
+          <span class="count" id="entryCount">0</span>
+        </div>
+
+        <div class="entries-list" id="entriesList">
+          <div class="empty-state">
+            <div class="empty-icon">✎</div>
+            <p>No journal entries yet.</p>
+            <span>Your saved entries will appear here.</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card viewer-card hidden" id="viewerCard">
+      <div class="section-heading">
+        <div>
+          <h2 id="viewerTitle">Journal Entry</h2>
+          <p id="viewerDate"></p>
+        </div>
+        <button class="secondary" id="closeViewerBtn" type="button">Close</button>
+      </div>
+      <div class="entry-content" id="viewerContent"></div>
+      <div class="viewer-actions">
+        <button class="secondary" id="downloadBtn" type="button">Download as .txt</button>
+        <button class="danger" id="deleteBtn" type="button">Delete Entry</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>Personal Journal App • Built with HTML, CSS and JavaScript</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
